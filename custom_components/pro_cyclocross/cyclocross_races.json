@@ -1,6 +1,6 @@
 {
   "season": "2026-2027",
-  "last_updated": "2026-09-14",
+  "last_updated": "2026-12-04",
   "races": [
     {
       "name": "Berencross Meulebeke",
@@ -243,6 +243,70 @@
       "series": "world_championships",
       "location": "Oostende, Belgium",
       "date": "2027-01-31"
+    },
+    {
+      "name": {
+        "en": "Belgian National Cyclocross Championships – Elite Women",
+        "nl": "BK Veldrijden – Elite Vrouwen",
+        "fr": "Championnats de Belgique de cyclo-cross – Elite Dames",
+        "de": "Belgische Cyclocross-Meisterschaft – Elite Frauen",
+        "it": "Campionati belgi di ciclocross – Elite Donne",
+        "es": "Campeonato de Bélgica de Ciclocrós – Élite Femenino",
+        "da": "Belgisk mesterskab i cyclocross – Elite kvinder",
+        "nb": "Belgisk mesterskap i sykkelcross – Elite kvinner",
+        "pt": "Campeonato da Bélgica de Ciclocrosse – Elite Feminino"
+      },
+      "series": "bk",
+      "location": "Bilzen-Hoeselt, Belgium",
+      "date": "2027-01-09"
+    },
+    {
+      "name": {
+        "en": "Belgian National Cyclocross Championships – Elite Men",
+        "nl": "BK Veldrijden – Elite Mannen",
+        "fr": "Championnats de Belgique de cyclo-cross – Elite Messieurs",
+        "de": "Belgische Cyclocross-Meisterschaft – Elite Männer",
+        "it": "Campionati belgi di ciclocross – Elite Uomini",
+        "es": "Campeonato de Bélgica de Ciclocrós – Élite Masculino",
+        "da": "Belgisk mesterskab i cyclocross – Elite mænd",
+        "nb": "Belgisk mesterskap i sykkelcross – Elite menn",
+        "pt": "Campeonato da Bélgica de Ciclocrosse – Elite Masculino"
+      },
+      "series": "bk",
+      "location": "Bilzen-Hoeselt, Belgium",
+      "date": "2027-01-10"
+    },
+    {
+      "name": {
+        "en": "Dutch National Cyclocross Championships – Elite Women",
+        "nl": "NK Veldrijden – Elite Vrouwen",
+        "fr": "Championnats des Pays-Bas de cyclo-cross – Elite Dames",
+        "de": "Niederländische Cyclocross-Meisterschaft – Elite Frauen",
+        "it": "Campionati olandesi di ciclocross – Elite Donne",
+        "es": "Campeonato de los Países Bajos de Ciclocrós – Élite Femenino",
+        "da": "Hollandsk mesterskab i cyclocross – Elite kvinder",
+        "nb": "Nederlandsk mesterskap i sykkelcross – Elite kvinner",
+        "pt": "Campeonato dos Países Baixos de Ciclocrosse – Elite Feminino"
+      },
+      "series": "nk",
+      "location": "Gemert, Netherlands",
+      "date": "2027-01-10"
+    },
+    {
+      "name": {
+        "en": "Dutch National Cyclocross Championships – Elite Men",
+        "nl": "NK Veldrijden – Elite Mannen",
+        "fr": "Championnats des Pays-Bas de cyclo-cross – Elite Messieurs",
+        "de": "Niederländische Cyclocross-Meisterschaft – Elite Männer",
+        "it": "Campionati olandesi di ciclocross – Elite Uomini",
+        "es": "Campeonato de los Países Bajos de Ciclocrós – Élite Masculino",
+        "da": "Hollandsk mesterskab i cyclocross – Elite mænd",
+        "nb": "Nederlandsk mesterskap i sykkelcross – Elite menn",
+        "pt": "Campeonato dos Países Baixos de Ciclocrosse – Elite Masculino"
+      },
+      "series": "nk",
+      "location": "Gemert, Netherlands",
+      "date": "2027-01-10"
     }
   ]
 }

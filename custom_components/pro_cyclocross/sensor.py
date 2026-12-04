@@ -28,6 +28,8 @@ SERIES_LABELS = {
     "x2o_trofee": "X2O Trofee",
     "hg_cross": "HG Cross",
     "world_championships": "UCI World Championships",
+    "bk": "Belgian National Championships",
+    "nk": "Dutch National Championships",
 }
 
 
